@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مسك | MISK</title>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Cairo:wght@400;700&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/products.css">
+<link rel="stylesheet" href="css/luxury.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#">مسك <span>MISK</span></a>
+  <nav><a href="#products">العطور</a><button id="cartBtn">السلة (<b id="count">0</b>)</button></nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <h1>مسك</h1>
+      <p class="latin">MISK PERFUMES</p>
+      <p>عطور بتفضل في الذاكرة.</p>
+      <a class="btn" href="#products">تسوّق الآن</a>
+    </div>
+    <div class="stage" id="stage"></div>
+  </section>
+
+  <section id="products">
+    <h2>مجموعتنا</h2>
+    <div class="grid" id="grid"></div>
+  </section>
+</main>
+
+<aside id="cart" hidden>
+  <h3>سلتك</h3>
+  <ul id="items"></ul>
+  <p>الإجمالي: <b id="total">0</b> ج.م</p>
+  <button class="btn" id="order">اطلب على واتساب</button>
+</aside>
+
+<footer>© مسك MISK</footer>
+
+<!-- الترتيب مهم: البيانات ثم الكلاسات ثم التشغيل -->
+<script src="js/data.js"></script>
+<script src="js/classes/Product.js"></script>
+<script src="js/classes/Cart.js"></script>
+<script src="js/classes/Bottle3D.js"></script>
+<script src="js/classes/Store.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
