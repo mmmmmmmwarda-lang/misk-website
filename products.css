@@ -1,0 +1,5 @@
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px;perspective:1000px}
+.card{background:var(--card);border-radius:20px;padding:28px;text-align:center;transition:transform .15s;transform-style:preserve-3d}
+.card .mini{width:80px;height:120px;margin:20px auto;border-radius:14px;box-shadow:0 20px 30px #0009,inset 12px 0 20px #fff5;transform:translateZ(40px)}
+.card p{opacity:.7}
+.card b{display:block;color:var(--gold);margin:10px}

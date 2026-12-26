@@ -1,0 +1,13 @@
+.hero{min-height:85vh;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-around;gap:40px}
+.hero h1{font:700 clamp(5rem,16vw,10rem)/1.1 'Aref Ruqaa',serif;color:var(--gold)}
+.stage{width:300px;height:400px;perspective:900px;display:grid;place-items:center}
+/* زجاجة 3D */
+.bottle{position:relative;width:170px;height:240px;transform-style:preserve-3d;margin-top:60px}
+.face{position:absolute;left:50%;top:0;height:240px;border:1px solid #f3dca5;border-radius:12px;background:linear-gradient(110deg,#6b4f22cc,#e8cc8acc 45%,#7a5a27cc)}
+.front,.back{width:170px;margin-left:-85px}
+.side{width:80px;margin-left:-40px;filter:brightness(.7)}
+.front{transform:translateZ(40px);display:grid;place-content:center;text-align:center;color:#1b140a;font:700 40px 'Aref Ruqaa',serif}
+.back{transform:rotateY(180deg) translateZ(40px)}
+.right{transform:rotateY(90deg) translateZ(85px)}
+.left{transform:rotateY(-90deg) translateZ(85px)}
+.cap{position:absolute;left:55px;top:-58px;width:60px;height:58px;border-radius:10px 10px 3px 3px;background:linear-gradient(90deg,#222,#777,#111)}
